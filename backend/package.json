@@ -1,0 +1,27 @@
+{
+  "name": "echo-research-platform-081416-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "latest",
+    "uuid": "latest",
+    "@mui/material": "^5.14.18",
+    "axios": "^1.6.2",
+    "bcrypt": "latest",
+    "connect-history-api-fallback": "latest",
+    "dotenv": "latest",
+    "express-validator": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "latest",
+    "mongoose": "latest",
+    "multer": "latest",
+    "openai": "latest",
+    "pg": "latest",
+    "socket.io": "^4.7.2",
+    "winston": "latest"
+  }
+}
